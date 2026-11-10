@@ -8,7 +8,7 @@ def SECONDlargest(a):
             secondlargest=largest
             largest=temp
         else :
-            if (temp>secondlargest and temp!=secondlargest):
+            if (temp>secondlargest and temp!=largest):
                 secondlargest=temp
     return (secondlargest)
 a=int(input("Enter a number:"))
