@@ -1,0 +1,13 @@
+def array(arr):
+    n=len(arr)-1
+    res=[]
+    while (n >= 0):
+        res.append(arr[n])
+        n=n-1
+    return res
+n=int(input("Enter length of array:"))
+arr=[]
+for i in range(n):
+    ans=int(input("Enter number of array"))
+    arr.append(ans)
+print (array(arr))
