@@ -6,5 +6,4 @@ for i in range (3):
 
 delete = int(input("Enter a Key to delete: "))
 fruits.pop(delete)
-print (fruits) 
-
+print (fruits)
